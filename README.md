@@ -11,36 +11,53 @@ To create a 3D model from given orthographic projection.
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
+1. Open Fusion 360 and create a new design file. Save the file as Ex: 3.1. 
+2. Select Create Sketch and select the XY Plane as the sketch plane. 
+3. Draw the centre lines, one horizontal and one vertical for symmetry. 
+<img width="706" height="558" alt="line" src="https://github.com/user-attachments/assets/9ed3ecc3-1e37-4fa5-9809-9078f1baa786" />
 
-![image](https://user-images.githubusercontent.com/113594316/198551199-8d9b7f6c-6ea7-4d59-8e8c-173f2b5e088f.png)
+4. In Front View, draw the main body. On the left side draw a semicircle of R16 and extend it as 
+a rectangle for a length of 36 mm. 
+<img width="1001" height="555" alt="rectangle" src="https://github.com/user-attachments/assets/1b8f2cc5-3100-461b-885d-f268cb794a98" />
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+5. On the right side of the main body, draw a rectangle of length 32 mm for the stem part. 
+6. Trim all the unwanted lines and keep only the outer profile of the part. 
+<img width="630" height="402" alt="trim" src="https://github.com/user-attachments/assets/e0df1c3e-ef02-422a-ad81-3d3d28b99674" />
 
-![image](https://user-images.githubusercontent.com/113594316/198551220-c7aa6694-4427-48e2-9d91-cd7e9615d651.png)
+7. Click Finish Sketch. Select Extrude tool and give the distance as 40 mm. This forms the total 
+width of the part. 
+<img width="670" height="792" alt="extude" src="https://github.com/user-attachments/assets/ec88b738-889a-45b9-8bdf-f9fb5e823632" />
 
-5.	Use inspect feature to measure the dimensions of sketch.
+8. Create a new sketch on the top face of the part for making the fork slot. 
+9. Draw a rectangle for the slot with 11 mm from top, 11 mm from bottom and 18 mm gap in the 
+middle. 
+10. Click Finish Sketch. Select Extrude, select Cut and select Through All to cut the fork slot. 
+11. Create a new sketch on the front face for the fork hole. 
+12. Draw a circle of Ø16 at the centre of the R16 end. 
+13. Click Finish Sketch. Select Extrude, select Cut and select Through All to cut the Ø16 hole. 
+<img width="632" height="772" alt="hole" src="https://github.com/user-attachments/assets/afa7668a-6a94-4e2a-bef5-71dcd6dbdcd1" />
 
-![image](https://user-images.githubusercontent.com/113594316/198551270-45875855-43a7-4471-af35-bd10cd9dd153.png)
+14. Create a new sketch on the right side face for the stem hole. 
+15. Draw a circle of Ø18 at the centre of the stem. 
+16. Click Finish Sketch. Select Extrude, select Cut and select Through All to cut the Ø18 hole. 
+17. Using View Cube, check the Top View, Front View and Right View. The fork, stem and holes 
+should be in correct position. 
+18. Click Isometric View and check the full 3D model. 
+19. Go to File, select New Drawing, From Design. 
+<img width="330" height="397" alt="draw" src="https://github.com/user-attachments/assets/17831a61-49cb-4ff8-a96c-f2ea009a43bb" />
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+20. Place Top View, Front View and Right View in the drawing sheet. 
+21. Create Section View A-A cutting through the centre line and show hatching for the cut 
+portion. 
+22. Give all dimensions like 52, 36, 32, 40, 32, 11, 18, Ø16, Ø18, R16. 
+23. Fill the title block, set the scale as 1:0.5 and save the drawing file as Ex: 3.1.
 
-![image](https://user-images.githubusercontent.com/113594316/198551309-8d7ac6c8-6740-479f-8186-195c89823fda.png)
-
-7.	Use extrude option to convert 3D model from sketch
-
-![image](https://user-images.githubusercontent.com/113594316/198551340-fe1f3b48-df79-44ef-a4ae-ff1cd22503ea.png)
-
-8.	After finishing the model convert to drawing sheet per  ISO standard.
-
-![image](https://user-images.githubusercontent.com/113594316/198551370-54509915-ec69-4862-9c17-156d61a83b11.png)
-
-## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198551872-276f8b80-bea8-4d4a-b2e8-bfdcd1e9d3cc.png)
 
 ## OUTPUT:
+
+<img width="831" height="658" alt="WhatsApp Image 2026-11-16 at 9 57 49 PM" src="https://github.com/user-attachments/assets/14d5b60d-25a3-45f0-bf48-10c3763e9b4d" />
+
+<img width="1120" height="766" alt="WhatsApp Image 2026-11-17 at 6 04 10 PM" src="https://github.com/user-attachments/assets/98f72e9d-31c8-4f7e-abce-6d6b1ff88049" />
 
 ## RESULT:
 Thus, 3D model is created from orthographic projection.
